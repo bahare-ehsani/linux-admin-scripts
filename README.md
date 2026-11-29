@@ -18,7 +18,7 @@ A Bash utility that displays essential Linux system and performance information,
 A Bash utility that creates compressed archives of log directories, verifies archive integrity, and maintains execution logs.
 
 - **Project Repository:** [log-archive-tool](https://github.com/bahare-ehsani/log-archive-tool)
-- **Project Page:** [roadmap.sh/log-archive](https://roadmap.sh/projects/log-archive)
+- **Project Page:** [roadmap.sh/log-archive-tool](https://roadmap.sh/projects/log-archive-tool)
 
 ### 3. Nginx Log Analyser
 
