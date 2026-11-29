@@ -1,8 +1,8 @@
 # Linux Administration & DevOps Portfolio
 
-A collection of practical Linux administration and DevOps projects focused on system management, automation, monitoring, and infrastructure operations.
+A collection of practical Linux administration and DevOps projects focused on system management, automation, monitoring, security, and infrastructure operations.
 
-Each project is maintained in its own public GitHub repository, with its own documentation, source code, and usage instructions.
+Each project is maintained in its own public GitHub repository, with independent source code, documentation, and development history.
 
 ## Projects
 
@@ -27,12 +27,34 @@ A Bash utility for analyzing Nginx access logs and summarizing the most frequent
 - **Project Repository:** [nginx-log-analyser](https://github.com/bahare-ehsani/nginx-log-analyser)
 - **Project Page:** [roadmap.sh/nginx-log-analyser](https://roadmap.sh/projects/nginx-log-analyser)
 
-## Environment
+### 4. SSH Remote Server Setup
+
+A hands-on Linux server administration project covering SSH key-based authentication, multiple client connection aliases, and Fail2ban integration with Firewalld for SSH brute-force protection.
+
+- **Project Repository:** [ssh-remote-server-setup](https://github.com/bahare-ehsani/ssh-remote-server-setup)
+- **Project Page:** [roadmap.sh/ssh-remote-server-setup](https://roadmap.sh/projects/ssh-remote-server-setup)
+
+### 5. GitHub Pages Deployment Workflow
+
+An Astro-based static website demonstrating automated deployment to GitHub Pages using GitHub Actions, including dependency installation, build automation, artifact generation, and deployment.
+
+- **Project Repository:** [gh-deployment-workflow](https://github.com/bahare-ehsani/gh-deployment-workflow)
+- **Project Page:** [roadmap.sh/github-actions-deployment-workflow](https://roadmap.sh/projects/github-actions-deployment-workflow)
+
+## Environment & Technologies
 
 - Linux
+- AlmaLinux
 - Bash
-- AlmaLinux 10.2 (development and testing environment)
+- OpenSSH
+- Fail2ban
+- Firewalld
 - Git & GitHub
+- GitHub Actions
+- Astro
+- Node.js & npm
+- Windows PowerShell
+- VMware Workstation
 
 ## Repository Structure
 
