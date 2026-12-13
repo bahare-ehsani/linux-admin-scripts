@@ -41,6 +41,13 @@ An Astro-based static website demonstrating automated deployment to GitHub Pages
 - **Project Repository:** [gh-deployment-workflow](https://github.com/bahare-ehsani/gh-deployment-workflow)
 - **Project Page:** [roadmap.sh/github-actions-deployment-workflow](https://roadmap.sh/projects/github-actions-deployment-workflow)
 
+### 6. Static Site Server
+
+A Linux-based static website hosting project using Nginx, with automated deployment through Bash, rsync, and SSH. Website files are transferred from a source server to a remote web server using a dedicated deployment user with restricted permissions.
+
+- **Project Repository:** [static-site-server](https://github.com/bahare-ehsani/static-site-server)
+- **Project Page:** [roadmap.sh/static-site-server](https://roadmap.sh/projects/static-site-server)
+
 ## Environment & Technologies
 
 - Linux
@@ -55,6 +62,9 @@ An Astro-based static website demonstrating automated deployment to GitHub Pages
 - Node.js & npm
 - Windows PowerShell
 - VMware Workstation
+- Nginx
+- rsync
+- SELinux
 
 ## Repository Structure
 
